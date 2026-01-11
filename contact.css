@@ -1,0 +1,25 @@
+/*   Contact  */
+  contact {
+      padding: 4rem 2rem;
+      background-color:var(background-color);
+      text-align: center;
+ }
+  
+       contact-form {
+       display:flex;
+       flex-direction:column;
+       gap:1rem;
+       max-width:500px;
+       margin: 0 auto;
+  }
+         contact-form button {
+         paddling: 0.75rem
+         background-color: var(-button-color);
+         color: var(-button-text-color);
+         border: none;
+         cursor: pointer;
+         transition: background 0.35;
+ }
+       .contact-form button.hover {
+         background-color;var(-highlight-color);
+  }

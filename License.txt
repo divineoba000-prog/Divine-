@@ -1,0 +1,15 @@
+HTML/CSS Template License
+Author:Divine Oba
+Date:2026-01-7
+      Grant of license:you are granted a non-exclusive, non-transferrable license to use this template according to the terms below
+      
+      Allowed use:you may use this template to build one website/project (for regular license) or multiple projects if you purchase an extended license
+       you may modify the template to fit your needs
+       you may use the template for personal or commercial projects depending on the license type purchase
+       
+       Restrictions:
+       Do not resell,redistribute,or share this template in any form
+       Do not claim the template as your own work
+       Do not include thr temlate in another template or product for sale unless you have an extended license
+       Warranty Disclaimer:this template is provided "as" without warranty of any kind the author is not responsible for any damages or losses resulting from its use
+           End of License

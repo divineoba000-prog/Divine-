@@ -1,0 +1,6 @@
+/*   About */
+ about {
+    padding: 4rem 2rem;
+    background-color: var(-background-color);
+    text-align: center;
+}

@@ -1,0 +1,22 @@
+/*   Hero section */
+ hero {
+   
+   text-align: center;
+   padding: 6rem 2rem;
+   background-color: var(-highlight color);
+   color: var(-button-text-color);
+}
+  
+     cta-btn {
+      padding: 0.75rem 2rem;
+      background-color: var(-button color);
+      color: var(-button-text-color);
+      border: none
+      cursor: pointer;
+      transition: transform 0.3s
+      margin-top: Irem;
+      cta-btn: hover {
+      transform: scale(1.05);
+}
+
+      
